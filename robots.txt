@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://counselorexpand.github.io/vermintide-2-save-editor/sitemap.xml
